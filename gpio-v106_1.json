@@ -1,12 +1,12 @@
 {
   "name": "SRS GPIO Module Firmware",
-  "version": "106",
+  "version": "166",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "gpio_v106_merged.bin", "offset": 0 }
+        { "path": "gpio_v166.bin", "offset": 0 }
       ]
     }
   ]
