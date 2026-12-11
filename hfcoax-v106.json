@@ -1,12 +1,12 @@
 {
   "name": "SRS #331 HF Coax Relay Module Firmware",
-  "version": "106",
+  "version": "166",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "hfcoax_v106_merged.bin", "offset": 0 }
+        { "path": "cx1_v166.bin", "offset": 0 }
       ]
     }
   ]
