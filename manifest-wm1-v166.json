@@ -1,6 +1,6 @@
 {
-  "name": "SRS Coax Relay Module Firmware",
-  "version": "123",
+  "name": "SRS Watt Meter Control Module",
+  "version": "166",
   "new_install_prompt_erase": true,
   "builds": [
     {
