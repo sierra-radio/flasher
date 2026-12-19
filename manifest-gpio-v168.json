@@ -1,0 +1,13 @@
+{
+  "name": "SRS GPIO Module Firmware",
+  "version": "168",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "gpio_v168.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
