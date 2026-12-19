@@ -6,7 +6,7 @@
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "gateway_1v5.bin", "offset": 0 }
+        { "path": "gateway_v15.bin", "offset": 0 }
       ]
     }
   ]
