@@ -1,12 +1,12 @@
 {
   "name": "SRS #xxx Gateway Device Firmware",
-  "version": "6",
+  "version": "25",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "gateway_v6.bin", "offset": 0 }
+        { "path": "gateway_v25.bin", "offset": 0 }
       ]
     }
   ]
