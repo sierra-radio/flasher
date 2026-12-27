@@ -1,12 +1,12 @@
 {
   "name": "SRS #361 Antenna Relay Control Module Firmware",
-  "version": "175",
+  "version": "177",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "ry1_v175.bin", "offset": 0 }
+        { "path": "ry1_v177.bin", "offset": 0 }
       ]
     }
   ]
