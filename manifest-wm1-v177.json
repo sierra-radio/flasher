@@ -1,12 +1,12 @@
 {
   "name": "SRS Watt Meter Control Module",
-  "version": "176",
+  "version": "177",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "wm1_v176.bin", "offset": 0 }
+        { "path": "wm1_v177.bin", "offset": 0 }
       ]
     }
   ]
