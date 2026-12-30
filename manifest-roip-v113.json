@@ -1,12 +1,12 @@
 {
   "name": "SRS #420 ROIP Device Firmware",
-  "version": "115",
+  "version": "113",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "roip_v115.bin", "offset": 0 }
+        { "path": "roip_v113.bin", "offset": 0 }
       ]
     }
   ]
