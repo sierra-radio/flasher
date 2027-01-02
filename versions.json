@@ -1,0 +1,143 @@
+{
+ "products": [
+  {
+   "id": "roip",
+   "name": "#420 ROIP Device",
+   "type": "ROIP551",
+   "versions": [
+    {
+     "version": "121",
+     "manifest": "manifest-roip-v121.json",
+     "file": "roip_v121.bin",
+     "notes": "Adds remote management."
+    }
+   ]
+  },
+  {
+   "id": "gateway",
+   "name": "#312 Gateway",
+   "type": "SRSGW",
+   "versions": [
+    {
+     "version": "29",
+     "manifest": "manifest-gateway-v29.json",
+     "file": "gateway_v29.bin",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "gpio",
+   "name": "#321 GPIO Module",
+   "type": "GPIO1",
+   "versions": [
+    {
+     "version": "178",
+     "manifest": "manifest-gpio1-v178.json",
+     "file": "gpio1_v178.bin",
+     "notes": "",
+     "date": "2027-01-01"
+    },
+    {
+     "version": "177",
+     "manifest": "manifest-gpio1-v177.json",
+     "file": "gpio1_v177.bin",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "hfcoax",
+   "name": "#331 HF Coax Relay Module",
+   "type": "CX1",
+   "versions": [
+    {
+     "version": "178",
+     "manifest": "manifest-cx1-v178.json",
+     "file": "cx1_v178.bin",
+     "notes": "",
+     "date": "2027-01-01"
+    },
+    {
+     "version": "177",
+     "manifest": "manifest-cx1-v177.json",
+     "file": "cx1_v177.bin",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "vhfcoax",
+   "name": "#332 VHF / UHF Coax Relay Module",
+   "type": "CX2",
+   "versions": [
+    {
+     "version": "178",
+     "manifest": "manifest-cx2-v178.json",
+     "file": "cx2_v178.bin",
+     "notes": "",
+     "date": "2027-01-01"
+    },
+    {
+     "version": "177",
+     "manifest": "manifest-cx2-v177.json",
+     "file": "cx2_v177.bin",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "wattmeter",
+   "name": "#335 RF Watt Meter Module",
+   "type": "WM1",
+   "versions": [
+    {
+     "version": "178",
+     "manifest": "manifest-wm1-v178.json",
+     "file": "wm1_v178.bin",
+     "notes": "",
+     "date": "2027-01-01"
+    },
+    {
+     "version": "177",
+     "manifest": "manifest-wm1-v177.json",
+     "file": "wm1_v177.bin",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "antrelay",
+   "name": "#361 Antenna Relay Control Module",
+   "type": "RY1",
+   "versions": [
+    {
+     "version": "178",
+     "manifest": "manifest-ry1-v178.json",
+     "file": "ry1_v178.bin",
+     "notes": "",
+     "date": "2027-01-01"
+    },
+    {
+     "version": "177",
+     "manifest": "manifest-ry1-v177.json",
+     "file": "ry1_v177.bin",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "argus",
+   "name": "#323 Argus Data Logger",
+   "type": "",
+   "versions": [
+    {
+     "version": "104",
+     "manifest": "manifest-argus-v104.json",
+     "file": "argus_v104.bin",
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

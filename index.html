@@ -44,154 +44,11 @@
     This browser can't update firmware. Please open this page in <b>Google Chrome</b> or <b>Microsoft Edge</b> on a desktop or laptop computer.
   </div>
 
-  <nav>
-    <a href="#roip">#420 ROIP Device</a>
-    <a href="#gpio">#321 GPIO Module</a>
-    <a href="#hfcoax">#331 HF Coax Relay</a>
-    <a href="#vhfcoax">#332 VHF / UHF Coax Relay</a>
-    <a href="#wattmeter">#335 RF Watt Meter</a>
-    <a href="#antrelay">#361 Antenna Relay Control</a>
-    <a href="#argus">#323 Argus Data Logger</a>
-  </nav>
-
-  <!-- =====================================================================
-       HOW TO EDIT THIS PAGE
-       New version of an existing product:
-         1. Upload the .bin and make a manifest for it (copy an existing one,
-            change "version" and "path").
-         2. Copy one <div class="version"> block in that product's section,
-            paste it at the top of the section, and change the title,
-            description, manifest file name and button text.
-         3. Move the "Latest" tag to the new version.
-       New product:
-         1. Copy a whole <section class="product"> block and give it a new id.
-         2. Add a matching link in the <nav> above.
-       ===================================================================== -->
-
-
-  <!-- ===== ROIP DEVICE ===== -->
-  <section class="product" id="roip">
-    <h2>#420 ROIP Device</h2>
-
-      <div class="version">
-      <div>
-        <h3>ROIP Device firmware rev 121 <span class="tag">Latest</span></h3>
-        <p>Adds remote management.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-roip-v121.json">
-        <button class="install" slot="activate">Install firmware rev 121</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-  
-
-  <!-- ===== GATEWAY MODULE ===== -->
-  <section class="product" id="gpio">
-    <h2>GATEWAY Module</h2>
-
-    <div class="version">
-      <div>
-        <h3>#312 Gateway Module version 29 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-gateway-v29.json">
-        <button class="install" slot="activate">Install v29</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-
-  
-  <!-- ===== #321 GPIO MODULE ===== -->
-  <section class="product" id="gpio">
-    <h2>#321 GPIO Module</h2>
-
-    <div class="version">
-      <div>
-        <h3>GPIO Module version 177 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-gpio1-v177.json">
-        <button class="install" slot="activate">Install v177</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-
-
-
-  <!-- ===== #331 HF COAX RELAY MODULE ===== -->
-  <section class="product" id="hfcoax">
-    <h2>#331 HF Coax Relay Module</h2>
-
-    <div class="version">
-      <div>
-        <h3>HF Coax Relay Module version 177 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-cx1-v177.json">
-        <button class="install" slot="activate">Install v177</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-
-  <!-- ===== #332 VHF / UHF COAX RELAY MODULE ===== -->
-  <section class="product" id="vhfcoax">
-    <h2>#332 VHF / UHF Coax Relay Module</h2>
-
-    <div class="version">
-      <div>
-        <h3>VHF / UHF Coax Relay Module version 177 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-cx2-v177.json">
-        <button class="install" slot="activate">Install v177</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-
-  <!-- ===== #335 RF WATT METER MODULE ===== -->
-  <section class="product" id="wattmeter">
-    <h2>#335 RF Watt Meter Module</h2>
-
-    <div class="version">
-      <div>
-        <h3>RF Watt Meter Module version 177 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-wm1-v177.json">
-        <button class="install" slot="activate">Install v177</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-
-  <!-- ===== #361 ANTENNA RELAY CONTROL MODULE ===== -->
-  <section class="product" id="antrelay">
-    <h2>#361 Antenna Relay Control Module</h2>
-
-    <div class="version">
-      <div>
-        <h3>Antenna Relay Control Module version 177 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="antrelay-v177.json">
-        <button class="install" slot="activate">Install v177</button>
-      </esp-web-install-button>
-    </div>
-  </section>
-
-  <!-- ===== #323 ARGUS DATA LOGGER ===== -->
-  <section class="product" id="argus">
-    <h2>#323 Argus Data Logger</h2>
-
-    <div class="version">
-      <div>
-        <h3>Argus Data Logger version 104 <span class="tag">Latest</span></h3>
-        <p>Current release.</p>
-      </div>
-      <esp-web-install-button manifest="manifest-argus-v104.json">
-        <button class="install" slot="activate">Install v104</button>
-      </esp-web-install-button>
-    </div>
-  </section>
+  <!-- This page makes its list from versions.json, which the cockpit's Firmware page updates: nothing here needs editing.
+       To add a version by hand: upload its .bin and manifest, then add it to its product in versions.json. -->
+  <nav id="nav"></nav>
+  <div id="products"></div>
+  <div class="notice" id="no-list">The list of firmware couldn't be loaded. Check your connection and reload the page.</div>
 
   <section class="help">
     <h3>How it works</h3>
@@ -213,6 +70,26 @@
   if (!("serial" in navigator)) {
     document.getElementById("no-serial").style.display = "block";
   }
+  function el(tag, attrs) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) if (k === "text") e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]);
+    for (var i = 2; i < arguments.length; i++) if (arguments[i]) e.appendChild(arguments[i]);
+    return e;
+  }
+  fetch("versions.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) {
+    d.products.forEach(function (p) {
+      if (!p.versions.length) return;
+      document.getElementById("nav").appendChild(el("a", { href: "#" + p.id, text: p.name }));
+      var s = el("section", { "class": "product", id: p.id }, el("h2", { text: p.name }));
+      p.versions.forEach(function (v, i) {
+        var t = el("h3", { text: "Version " + v.version + " " }, i ? null : el("span", { "class": "tag", text: "Latest" }));
+        s.appendChild(el("div", { "class": "version" }, el("div", {}, t, el("p", { text: v.notes || (i ? "Earlier release." : "Current release.") })),
+          el("esp-web-install-button", { manifest: v.manifest }, el("button", { "class": "install", slot: "activate", text: "Install v" + v.version }))));
+      });
+      document.getElementById("products").appendChild(s);
+    });
+    if (location.hash) { var h = document.getElementById(location.hash.slice(1)); if (h) h.scrollIntoView(); }
+  }).catch(function () { document.getElementById("no-list").style.display = "block"; });
 </script>
 </body>
 </html>

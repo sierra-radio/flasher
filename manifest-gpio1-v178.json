@@ -1,0 +1,16 @@
+{
+  "name": "SRS #321 GPIO Module Firmware",
+  "version": "178",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "gpio1_v178.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
